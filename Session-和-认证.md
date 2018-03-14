@@ -1,6 +1,3 @@
-## Session 与 认证
-
----
 ### 认证方法
 
 使用 **Login()** 方法认证并创建一个 Session。若登录成功，**Login()** 方法返回一个 **EAMSSession** 对象。
