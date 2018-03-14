@@ -16,4 +16,12 @@
 - 抢课（CLI）
 
 ---
+
+#### 安装 (Installation)
+```bash
+    git clone https://github.com/Sunmxt/UESTC-EAMS.git
+```
+后续预计会上传到 PIP 
+
+---
 接口细节请参考 Wiki 的开发文档。
