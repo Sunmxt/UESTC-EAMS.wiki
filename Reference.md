@@ -7,7 +7,7 @@ Reference 用于开发时查阅相关细节。使用方法建议查看 Wiki 中�
 ### 目录
 
 - 认证
-  - [EAMSSession](class-uestc_eamseamssession)
+  - [EAMSSession](#class-uestc_eamseamssession)
   - Login
 - 选课接口
   - [EAMSElectCourseSession](#class-uestc_eamseamselectcoursesession)
