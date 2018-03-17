@@ -82,12 +82,38 @@ Reference 用于开发时查阅相关细节。使用方法建议查看 Wiki 中�
 
 - **ElectCourse**
 
-  [**EAMSElectCourseSession**](#EAMSElectCourseSession) 接口对象。包含各类选课平台的操作接口。请参考 EAMSElectCourseSession 相关内容。
+  [**EAMSElectCourseSession**](#class-uestc_eamseamselectcoursesession) 接口对象。包含各类选课平台的操作接口。请参考 EAMSElectCourseSession 相关内容。
 
 
 ---
 
-#### class uestc_eams.EAMSElectCourseSession()
+### class uestc_eams.elect_course.EAMSElectCourseSession(_cookiejar_ref_list, _session)
+
+包含选课平台基础信息，由 **EAMSSession** 创建。
+
+- **Opened**
+
+  **bool** 变量。表示选课平台是否开启。
 
 
+- **Platform**
 
+  **dict** 对象。平台名称和对应接口的映射。接口是 [**ElectCoursePlatform**](#class-uestc_eamseamselectcoursesession) 实例。
+
+
+---
+
+### uestc_eams.Login(*_username*, *_password*)
+
+登陆教务系统。*_username* 指定用户名，*_password* 指定密码。  
+
+若登陆成功，返回 EAMSSession 对象实例，否则返回 None。
+
+---
+### class uestc_eams.elect_course.EAMSElectCourseSession.ElectCoursePlatform(*_name*, *_url*, *_session*)
+
+选课平台接口。
+
+- **Counts**
+
+**dict** 对象。存储了课程ID对应的课程容量。
