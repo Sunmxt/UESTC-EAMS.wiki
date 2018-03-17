@@ -193,6 +193,6 @@ Reference 用于开发时查阅相关细节。使用方法建议查看 Wiki 中�
 
 - **GetCourseByID**(_id)
 
-  根据课程ID查找对应课程信息。信息格式参考 **Courses** 属性的说明。
+  根据课程ID查找对应课程信息。格式参考 **Courses** 属性。
 
 
