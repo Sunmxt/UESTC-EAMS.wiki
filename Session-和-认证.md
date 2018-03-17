@@ -23,4 +23,4 @@
 
 **EAMSSession** 对外提供易用的状态管理，各类操作接口也将由 **EAMSSession** 实例创建。各类操作请参考 Wiki 内对应的 Page。
 
-**EAMSSession** 对象的属性和方法，请参考 Reference - EAMSSession.
+**EAMSSession** 对象的属性和方法，请参考 [**Reference - EAMSSession**](class-uestc_eamseamssession).
