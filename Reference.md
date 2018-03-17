@@ -7,15 +7,15 @@ Reference 用于开发时查阅相关细节。使用方法建议查看 Wiki 中�
 ### 目录
 
 - 认证
-  - [EAMSSession](#EAMSSession)
+  - [EAMSSession](class-uestc_eamseamssession)
   - Login
 - 选课接口
-  - [EAMSElectCourseSession](#EAMSElectCourseSession)
+  - [EAMSElectCourseSession](#class-uestc_eamseamselectcoursesession)
   - ElectCoursePlatform
 
 ---
 
-### class uestc_eams.EAMSSession(){#EAMSSesion}
+### class uestc_eams.EAMSSession()
 
 教务系统 Session，提供基本的登陆、登出和其他的接口。
 
@@ -87,7 +87,7 @@ Reference 用于开发时查阅相关细节。使用方法建议查看 Wiki 中�
 
 ---
 
-#### class uestc_eams.EAMSElectCourseSession(){#EAMSElectCourseSession}
+#### class uestc_eams.EAMSElectCourseSession()
 
 
 
